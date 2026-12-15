@@ -21,6 +21,7 @@ pylatexenc==2.10
 pylint
 pytest
 pytest-reportlog
+rdkit
 regex
 scipy
 sympy
