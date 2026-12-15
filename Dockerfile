@@ -35,6 +35,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     ocaml \
     perl \
     perl-doc \
+    # Lexer and parser generators (libfl-dev and libbison-dev provide -lfl and -ly)
+    flex \
+    libfl-dev \
+    bison \
+    libbison-dev \
     # Java (architecture agnostic)
     openjdk-17-jdk \
     # Database
